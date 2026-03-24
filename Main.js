@@ -17,8 +17,6 @@ console.log("Espero compartilhar muitos projetos interessantes aqui")
 function saudacao() {
     console.log("Olá, seja bem vindo ao meu mundo!")
 }
-    console.log("Olá, seja bem vindo ao meu projeto!")
-
 
 function soma(a,b) {
     return a + b
