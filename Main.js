@@ -26,3 +26,8 @@ function soma(a,b) {
 
 console.log("A soma de 5 e 3 é: " + soma(5, 3))
 
+function multiplicacao(a,b) {
+    return a * b
+}
+
+console.log("2 multiplicado por 5 é igual a: " + multiplicacao(5, 2))
